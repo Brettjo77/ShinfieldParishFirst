@@ -16,6 +16,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 | `form.action`, `form.provider`, `form.dataLocation` | The sign-up form service's endpoint, name and where it stores data. |
 | `privacy.controller`, `privacy.retainUntil` | Who the data controller is, and the deletion date. |
 | `links.ecCandidateGuidance` | The Electoral Commission's guidance page for parish candidates. |
+| `candidateContactByText` | The date would-be candidates should get in touch by. Hidden on the live site until set. |
 | `wardCount`, `wards`, `wardsConfirmed` | Wards for 2027. Set `wardsConfirmed` to `true` once Wokingham confirms them. |
 | `launchMeeting` | Date, venue, and `confirmed`. When `confirmed` is `true`, "(to be confirmed)" disappears and an "Add to your calendar" link appears. Set `isoDate` (YYYY-MM-DD) too: the notice disappears the day after. Set `show` to `false` to hide it. |
 | `figures` | Precept and Band D figures, and `lastChecked` (YYYY-MM-DD). Re-check before going live and at least every three months. |

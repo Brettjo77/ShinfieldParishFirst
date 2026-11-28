@@ -9,10 +9,11 @@ permalink: /stand-with-us/
 <p class="eyebrow">Stand with us</p>
 <h1>Stand with us</h1>
 
-There are two ways to stand with Shinfield Parish First: put yourself forward for a seat, or back us as an advocate. Either way, we won't ask about your party politics. All we ask is that you put the parish first.
+There are three ways in: join us as a supporter, put yourself forward for a seat, or help as an advocate. Whichever you choose, we won't ask about your party politics. All we ask is that you put the parish first.
 
 <nav class="on-page" aria-label="On this page">
 <ul>
+<li><a href="/stand-with-us/?role=join#signup">Join as a supporter</a></li>
 <li><a href="#stand">Stand for a seat</a></li>
 <li><a href="#advocate">Be an advocate</a></li>
 <li><a href="#signup">Put your name forward</a></li>
@@ -25,7 +26,7 @@ There are two ways to stand with Shinfield Parish First: put yourself forward fo
 <div class="wrap prose">
 <h2 id="stand">Could you be a parish councillor?</h2>
 
-You don't need experience. You need to care about the parish and be willing to give {{ site.timeCommitment }}.
+You don't need experience. You need to care about the parish and be willing to give {{ site.timeCommitment }}.{% include "partials/contact-by.njk" %}
 
 We want a real cross-section of the parish: different ages, backgrounds, jobs and skills, from every ward, so that everyone brings something new. If you've run a club, a business, a budget or a busy household, you've got something to offer.
 

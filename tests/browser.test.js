@@ -83,6 +83,8 @@ test("?role=advocate pre-ticks the advocate box; nothing is pre-ticked otherwise
   await page.goto(base + "/stand-with-us/?role=advocate#signup");
   assert.equal(await page.isChecked("#help-advocate"), true);
   assert.equal(await page.isChecked("#consent"), false);
+  await page.goto(base + "/stand-with-us/?role=join");
+  assert.equal(await page.isChecked("#help-join"), true);
   await page.goto(base + "/stand-with-us/?role=candidate");
   assert.equal(await page.isChecked("#help-candidate"), true);
   await page.goto(base + "/stand-with-us/");

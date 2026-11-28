@@ -41,7 +41,7 @@
   var checks = [
     { id: "name", field: "field-name", target: "name", test: function () { return form.name.value.trim() !== ""; }, msg: "Enter your name" },
     { id: "email", field: "field-email", target: "email", test: function () { return emailOk(form.email.value.trim()); }, msg: "Enter an email address like name@example.com" },
-    { id: "help", field: "field-help", target: "help-candidate", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Choose at least one way you'd like to help" },
+    { id: "help", field: "field-help", target: "help-join", test: function () { return form.querySelectorAll('input[name="help"]:checked').length > 0; }, msg: "Choose at least one way you'd like to help" },
     { id: "consent", field: "field-consent", target: "consent", test: function () { return form.consent.checked; }, msg: "Tick the box to agree to us keeping your details" }
   ];
 

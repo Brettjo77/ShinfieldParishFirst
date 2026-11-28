@@ -23,6 +23,42 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 </div>
 </section>
 
+<section class="section" aria-labelledby="questions">
+<div class="wrap prose">
+<h2 id="questions">Questions people ask</h2>
+<div class="faq">
+<details>
+<summary>Aren't you just another party?</summary>
+<p>No. We're not linked to any national party, and there is no whip. The law only lets a group of candidates share a name and emblem on the ballot paper if the group registers with the Electoral Commission as a party. So {% if site.ecRegistered %}we have registered{% else %}we are registering{% endif %}, but only for Shinfield Parish Council elections. It's paperwork, not politics.</p>
+</details>
+<details>
+<summary>Will someone tell your councillors how to vote?</summary>
+<p>No. Every Shinfield Parish First councillor votes the way they think is right for the parish. We share a name and three simple principles, not a party line.</p>
+</details>
+<details>
+<summary>Are you against the political parties?</summary>
+<p>No. We're not here to oppose anyone. People from any party can make good parish councillors. We just think the parish council works best with a strong independent voice, and that no single party should run it.</p>
+</details>
+<details>
+<summary>Do I have to give up my own politics to join or help?</summary>
+<p>No. How you vote in borough or general elections is your business, and we'll never ask.</p>
+</details>
+<details>
+<summary>Are you part of the parish council?</summary>
+<p>No. We're a separate, independent group of residents. If you're looking for Shinfield Parish Council itself, see our <a href="/contact/">contact page</a> for where to find it.</p>
+</details>
+<details>
+<summary>What can a parish councillor actually change?</summary>
+<p>More than most people think, and less than some promise. Read <a href="/what-a-councillor-does/">what a parish councillor does</a>, including what the parish council can't do.</p>
+</details>
+<details>
+<summary>How do I vote for you?</summary>
+<p>On {{ site.electionDateText }}, look for Shinfield Parish First next to candidates' names on your ballot paper{% if not site.ecRegistered %}, once our registration is confirmed{% endif %}.</p>
+</details>
+</div>
+</div>
+</section>
+
 <section class="section section-alt">
 <div class="wrap prose">
 <h2>What a parish council can do when people work together</h2>

@@ -128,7 +128,7 @@ test("sign-up form: consent unticked and required, required fields labelled, pri
   assert.match(form, /maxlength="500"/);
   assert.ok(!/type="tel"|name="phone"|name="address"|date of birth/i.test(form), "no extra personal fields");
   const boxes = [...form.matchAll(/name="help" value="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(boxes.length, 7);
+  assert.equal(boxes.length, 8);
   assert.ok(boxes.includes("Be an advocate and spread the word"));
 });
 

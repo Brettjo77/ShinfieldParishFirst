@@ -8,7 +8,13 @@
   "seats": 18,
   "majority": 10,
   "wardCount": "[[5, confirm for 2027]]",
-  "wards": ["Shinfield Village", "Shinfield North", "Spencers Wood and Three Mile Cross", "Spencers Wood South", "Grazeley"],
+  "wards": [
+    "Shinfield Village",
+    "Shinfield North",
+    "Spencers Wood and Three Mile Cross",
+    "Spencers Wood South",
+    "Grazeley"
+  ],
   "wardsConfirmed": false,
   "ecRegistered": false,
   "imprint": {
@@ -37,8 +43,14 @@
     "ecCandidateGuidance": "[[Electoral Commission guidance URL for parish candidates, Brett to confirm]]",
     "parishCouncil": "https://www.shinfieldparish.gov.uk/"
   },
-  "analytics": { "enabled": false, "goatcounterCode": "" },
-  "founder": { "name": "Brett Johnson", "role": "Shinfield Parish Councillor and Chair of the Facilities Committee" },
+  "analytics": {
+    "enabled": false,
+    "goatcounterCode": ""
+  },
+  "founder": {
+    "name": "Brett Johnson",
+    "role": "Shinfield Parish Councillor and Chair of the Facilities Committee"
+  },
   "launchMeeting": {
     "show": true,
     "confirmed": false,
@@ -57,5 +69,6 @@
   },
   "timeCommitment": "15 to 20 hours a month",
   "nominationDeadlineText": "about Thursday 8 April 2027, 4pm",
-  "nominationDeadlineConfirmed": false
+  "nominationDeadlineConfirmed": false,
+  "candidateContactByText": "[[date to get in touch by if you want to stand, e.g. Friday 26 February 2027]]"
 }
