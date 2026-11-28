@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "About us · Shinfield Parish First"
-description: "Why Shinfield Parish First exists, what an independent parish council can achieve when people work together, and who is behind the group."
+description: "Why Shinfield Parish First exists, what a parish council can achieve when its members work together rather than along party lines, and who is behind it."
 permalink: /about/
 cta: advocate
 ---
@@ -25,9 +25,9 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 
 <section class="section section-alt">
 <div class="wrap prose">
-<h2>What an independent parish council can do</h2>
+<h2>What a parish council can do when people work together</h2>
 
-Shinfield Parish Council's current councillors sit as independents. No party tells them how to vote, and each makes their own call on what's right for the parish. Here is some of what the council and its committees have been working on. These are the council's decisions and the council's work, not ours. We show them because they show what local people working together can achieve.
+Most of Shinfield Parish Council's current councillors were elected without a party label. Here is some of what the council and its committees have been working on. These are the council's decisions and the council's work, not ours. We show them because they show what a parish council can achieve when its members work together on projects rather than along party lines.
 
 <ol class="record">
 {%- for item in achievements | published %}
