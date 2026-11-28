@@ -29,7 +29,7 @@ Each page is one file (`index.md` is Home). Plain paragraphs are ordinary text; 
 
 ## Brett's record: `src/_data/achievements.json`
 
-One block per item, in the order shown. Fields: `title`, `text`, `status` (`complete`, `in-use`, `agreed`, `agreed-in-principle`, `in-progress`), `statusText`, `source`, `lastChecked`, `publish` (`true` or `false`).
+One block per item, in the order shown. Write `text` with the council as the subject (these are the council's decisions), and put Brett's recorded part, if any, in `role`. Fields: `title`, `text`, `role`, `status` (`complete`, `in-use`, `agreed`, `agreed-in-principle`, `in-progress`), `statusText`, `source`, `lastChecked`, `publish` (`true` or `false`).
 
 Rules: never upgrade wording ("agreed in principle" stays so until a signed document exists), always describe Brett's recorded role (led, seconded, helped negotiate), and never add anything from internal or negotiation papers.
 

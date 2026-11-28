@@ -32,6 +32,12 @@ Parish councils look after the things on our doorstep: pitches, play areas, hall
 
 In May 2027 every one of the {{ site.seats }} seats is up for election. We want residents to have a real local choice in every ward, so we are bringing together independent people who will each think for themselves and put the parish first.
 
+## However you vote elsewhere
+
+It doesn't matter how you vote in borough or general elections. Those are about national and borough politics. The parish is about pitches, play areas, halls and paths, and there's no party-political way to fix a playground fence.
+
+A good parish council works as a team: people with different views working together on projects, not sitting on party lines. It's more Vicar of Dibley than The West Wing.
+
 [Read more about us](/about/)
 
 </div>

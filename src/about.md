@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "About us · Shinfield Parish First"
-description: "Why Shinfield Parish First exists, who founded it, and the parish projects Brett Johnson has worked on with Shinfield Parish Council as Facilities chair."
+description: "Why Shinfield Parish First exists, what an independent parish council can achieve when people work together, and who is behind the group."
 permalink: /about/
 cta: advocate
 ---
@@ -16,18 +16,18 @@ Shinfield Parish First is open to anyone who lives or works in the parish and sh
 
 {% if site.ecRegistered %}We are registered with the Electoral Commission as a local party, only for Shinfield Parish Council elections.{% else %}We are registering as a local party with the Electoral Commission, only for Shinfield Parish Council elections.{% endif %} That is simply what lets independents share a name and emblem on the ballot paper.
 
+## Teamwork, not party lines
+
+It doesn't matter how you vote in borough or general elections. Parish work doesn't split along party lines: it's about getting things done for the people who live here. That needs a team with a real mix of ages, backgrounds and skills, where everyone brings something new and each person makes their own call on what's right for the parish.
+
 </div>
 </section>
 
 <section class="section section-alt">
 <div class="wrap prose">
-<h2>Founded by {{ site.founder.name }}</h2>
-<figure class="pull-quote">
-<blockquote><p>“I joined the parish council in 2025 with no background in local government. It's been rewarding, demanding and worthwhile.”</p></blockquote>
-<figcaption>{{ site.founder.name }}, {{ site.founder.role }}</figcaption>
-</figure>
+<h2>What an independent parish council can do</h2>
 
-Brett is a long-time resident who joined Shinfield Parish Council in 2025 with no background in local government, and now chairs its Facilities Committee. The projects below are decisions and work of the council and its committees. Brett's part in each is described as the council's own records show it.
+Shinfield Parish Council's current councillors sit as independents. No party tells them how to vote, and each makes their own call on what's right for the parish. Here is some of what the council and its committees have been working on. These are the council's decisions and the council's work, not ours. We show them because they show what local people working together can achieve.
 
 <ol class="record">
 {%- for item in achievements | published %}
@@ -35,16 +35,25 @@ Brett is a long-time resident who joined Shinfield Parish Council in 2025 with n
 <h3>{{ item.title }}</h3>
 <p>{{ item.text }}</p>
 <p class="record-status"><strong>Status:</strong> {{ item.statusText | ph | safe }}</p>
-<p class="record-source">Source: {{ item.source }}. Last checked {{ item.lastChecked | longDate }}.</p>
+<p class="record-source">Source: {{ item.source }}. Last checked {{ item.lastChecked | longDate }}.{% if item.role %} {{ item.role }}{% endif %}</p>
 </li>
 {%- endfor %}
 </ol>
-<p class="small-note">These were decisions of Shinfield Parish Council and its committees. This site is not run by or connected with the parish council.</p>
+<p class="small-note">These were decisions of Shinfield Parish Council and its committees. Current councillors are not part of Shinfield Parish First unless they say so, and nothing here means they support us. This site is not run by or connected with the parish council.</p>
 </div>
 </section>
 
 <section class="section">
 <div class="wrap prose">
+<h2>Who started it</h2>
+
+Shinfield Parish First was started by {{ site.founder.name }}, a long-time resident who joined the parish council in 2025 with no background in local government and now chairs its Facilities Committee.
+
+<figure class="pull-quote">
+<blockquote><p>“It's been rewarding, demanding and worthwhile.”</p></blockquote>
+<figcaption>{{ site.founder.name }}, {{ site.founder.role }}</figcaption>
+</figure>
+
 <h2>Who else is involved</h2>
 {%- set people = people | consented %}
 {%- if people.length %}

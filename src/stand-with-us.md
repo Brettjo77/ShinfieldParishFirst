@@ -27,6 +27,8 @@ There are two ways to stand with Shinfield Parish First: put yourself forward fo
 
 You don't need experience. You need to care about the parish and be willing to give {{ site.timeCommitment }}.
 
+We want a real cross-section of the parish: different ages, backgrounds, jobs and skills, from every ward, so that everyone brings something new. If you've run a club, a business, a budget or a busy household, you've got something to offer.
+
 ## Who can stand
 
 You must be 18 or over on nomination day, a British, Irish or qualifying Commonwealth citizen or an eligible EU citizen, and meet at least one of these:
