@@ -23,6 +23,34 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 </div>
 </section>
 
+<section class="section section-alt" aria-labelledby="statement">
+<div class="wrap prose">
+<h2 id="statement">Our founding statement</h2>
+
+**Local people, local decisions, no party whip.**
+
+Shinfield Parish Council looks after the things residents use every day: sports pitches and pavilions, play areas, open spaces, allotments, community buildings, and the parish's voice on planning. It spends about {{ site.figures.precept }} a year, paid by every household through council tax.
+
+None of that is left or right. A floodlit padel court, a safe cycling trail for children or a long lease that secures a sports site does not belong to any national party. We believe parish decisions should be made by residents answering to residents, not to a party line set somewhere else. We are not against any party. We are for Shinfield parish.
+
+We stand for the parish council only. We will not stand for the borough council or Parliament.
+
+We deliberately don't publish a long list of policy positions, because a free vote means each councillor makes up their own mind. Our manifesto will set out a few shared priorities, taken from what residents tell us in our survey.
+
+## How we are run
+
+Our draft rules will be agreed at our founding meeting. They say:
+
+- **Membership is free** and open to anyone who lives, works or studies in the parish and supports the founding statement. Members can't belong to another registered party.
+- **A committee of 4 to 10 members** runs the group, including a Chair, Secretary and Treasurer, all elected each year at an annual general meeting that every member can attend.
+- **No whip.** Nobody in the group, no rule and no meeting can tell a councillor how to vote. Councillors follow the parish council's Code of Conduct, which always comes first.
+- **Candidates are chosen fairly.** Members apply, a panel of at least three committee members talks with them, and the committee approves candidates by majority.
+- **Open money.** Our money is held in a bank account in the group's name, and every payment needs two unrelated signatories. We will publish where larger donations come from, and we won't take money from any national party.
+- **Unpaid.** Nobody is paid. Reasonable expenses are repaid against receipts.
+
+</div>
+</section>
+
 <section class="section" aria-labelledby="questions">
 <div class="wrap prose">
 <h2 id="questions">Questions people ask</h2>
