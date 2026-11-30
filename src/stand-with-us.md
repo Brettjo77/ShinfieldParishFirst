@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-title: "Stand with us · Shinfield Parish First"
+title: "Stand with us · Shinfield Parish Independents"
 description: "Stand for Shinfield Parish Council in May 2027 or back us as an advocate. Who can stand, the road to polling day, and how to put your name forward."
 permalink: /stand-with-us/
 ---

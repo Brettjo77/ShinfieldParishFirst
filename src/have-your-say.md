@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: "Have your say · Shinfield Parish First"
-description: "Tell Shinfield Parish First what the parish council should do next: a five-minute survey on facilities, priorities and how you like to be kept informed."
+title: "Have your say · Shinfield Parish Independents"
+description: "Tell Shinfield Parish Independents what the parish council should do next: a five-minute survey on facilities, priorities and how you like to be kept informed."
 permalink: /have-your-say/
 cta: advocate
 ---

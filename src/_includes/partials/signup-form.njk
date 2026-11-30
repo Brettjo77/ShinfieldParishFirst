@@ -1,4 +1,4 @@
-{%- set consentText = "I agree to Shinfield Parish First keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the privacy notice." -%}
+{%- set consentText = "I agree to Shinfield Parish Independents keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the privacy notice." -%}
 {%- set connected = not (site.form.action | isPh) -%}
 {%- set recorded = site.form.action | phAttr -%}
 {%- if not connected and not build.isProduction %}
@@ -57,7 +57,7 @@
 </div>
 <div class="field" id="field-consent">
 <p class="field-error" id="consent-error" hidden></p>
-<div class="check check-consent"><input type="checkbox" id="consent" name="consent" value="yes" required><label for="consent">I agree to Shinfield Parish First keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the <a href="/privacy/">privacy notice</a>. (required)</label></div>
+<div class="check check-consent"><input type="checkbox" id="consent" name="consent" value="yes" required><label for="consent">I agree to Shinfield Parish Independents keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the <a href="/privacy/">privacy notice</a>. (required)</label></div>
 </div>
 <div class="hp" aria-hidden="true">
 <label for="hp-field">Leave this empty</label>

@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-title: "What a parish councillor does · Shinfield Parish First"
+title: "What a parish councillor does · Shinfield Parish Independents"
 description: "Plain English guide to Shinfield Parish Council: its budget, what it can and can't do, what the job of a parish councillor involves, and why 2027 matters."
 permalink: /what-a-councillor-does/
 cta: stand

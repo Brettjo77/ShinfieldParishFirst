@@ -1,8 +1,8 @@
-# Shinfield Parish First website
+# Shinfield Parish Independents website
 
-The website for **Shinfield Parish First**: independent residents standing under one name in the Shinfield Parish Council election on Thursday 6 May 2027.
+The website for **Shinfield Parish Independents**: independent residents standing under one name in the Shinfield Parish Council election on Thursday 6 May 2027.
 
-It has two jobs: explain what Shinfield Parish First is and why it exists, and recruit candidates and advocates.
+It has two jobs: explain what Shinfield Parish Independents is and why it exists, and recruit candidates and advocates.
 
 The full specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/SPF-WEBSITE-SPEC.md).
 
@@ -73,4 +73,4 @@ docs/                       hand-over notes and the original brief
 
 ## Licence
 
-Code: MIT. Content, name and logos: all rights reserved to Shinfield Parish First. See [LICENSE](LICENSE).
+Code: MIT. Content, name and logos: all rights reserved to Shinfield Parish Independents. See [LICENSE](LICENSE).
