@@ -30,13 +30,13 @@ const css = `
 html,body{margin:0}
 .card{width:1200px;height:630px;box-sizing:border-box;background:${t["--color-band-bg"]};color:${t["--color-band-text"]};
   display:grid;grid-template-columns:300px 1fr;grid-template-rows:1fr auto;column-gap:56px;padding:64px 72px 0;font-family:B,sans-serif;
-  border-bottom:14px solid ${t["--color-rule"]}}
+  border-bottom:14px solid ${t["--color-green-rule"]}}
 .card img{width:300px;height:300px;align-self:center}
 .name{font-family:H,sans-serif;font-weight:800;font-size:84px;line-height:1;letter-spacing:-1.5px;margin:0}
-.tag{font-family:H,sans-serif;font-weight:700;font-size:44px;color:${t["--color-band-text"]};margin:18px 0 0;opacity:.9}
+.tag{font-family:H,sans-serif;font-weight:700;font-size:44px;color:${t["--color-band-accent"]};margin:18px 0 0}
 .when{font-size:30px;font-weight:700;margin:34px 0 0;padding-top:20px;border-top:4px solid ${t["--color-decoration"]};display:inline-block}
 .text{align-self:center}
-.imprint{grid-column:1 / -1;font-size:19px;padding:18px 0 20px;border-top:1px solid ${t["--color-rule"]};margin-top:24px}`;
+.imprint{grid-column:1 / -1;font-size:19px;padding:18px 0 20px;border-top:1px solid ${t["--color-band-rule"]};margin-top:24px}`;
 
 const card = `<!doctype html><meta charset="utf-8"><style>${css}</style>
 <div class="card"><img src="${svgUrl("spf-logo-colour-on-dark.svg")}" alt="">

@@ -7,12 +7,20 @@
 .btn:hover { text-decoration: underline; }
 .btn-secondary { background: var(--color-button-secondary-bg); border-color: var(--color-button-secondary-bg); color: var(--color-button-secondary-text); }
 .btn-small { min-height: 44px; padding: 6px 14px; }
-.btn-on-dark { background: var(--color-band-text); border-color: var(--color-band-text); color: var(--color-heading); }
+.btn-on-dark { background: var(--color-button-bg); border-color: var(--color-button-bg); color: var(--color-button-text); }
 .btn-note { font-weight: 400; }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.25rem 0 0.75rem; max-width: none; }
 
-/* Home hero */
-.hero { padding-block: 2rem 2.5rem; }
+/* Home hero: near-black band, copper highlights, the one thin green rule underneath */
+.hero { padding-block: 2.25rem 2.75rem; background: var(--color-band-bg); color: var(--color-band-text); border-bottom: 6px solid var(--color-green-rule); }
+.hero h1 { color: var(--color-band-text); }
+.hero .eyebrow { color: var(--color-band-accent); }
+.hero a:not(.btn) { color: var(--color-band-text); }
+.hero :focus-visible { outline-color: var(--color-band-focus); }
+.hero .btn-secondary { background: transparent; border-color: var(--color-band-text); color: var(--color-band-text); }
+.hero .facts li { border-left-color: var(--color-band-accent); }
+.hero .fact-number { color: var(--color-band-text); }
+.hero .fact-label { color: var(--color-band-muted); }
 .hero h1 { max-width: 20ch; }
 .facts { list-style: none; padding: 0; margin: 1.75rem 0 0; display: flex; flex-wrap: wrap; gap: 16px 40px; }
 .facts li { display: flex; flex-direction: column; border-left: 4px solid var(--color-decoration); padding-left: 12px; }
@@ -23,7 +31,7 @@
 /* Cards */
 .cards { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
 .card { background: var(--color-surface); border-top: 4px solid var(--color-decoration); padding: 16px 18px; border-radius: 0 0 var(--radius) var(--radius); }
-.section-alt .card { background: var(--color-bg); }
+.section-alt .card { background: var(--color-surface); }
 .card p { margin: 0.4em 0 0; }
 .card-action p:last-child { margin-top: 1rem; }
 @media (min-width: 40em) { .cards-4, .cards-2 { grid-template-columns: repeat(2, 1fr); } }
@@ -56,7 +64,7 @@
 /* Can / can't */
 .two-col { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 1rem; }
 @media (min-width: 48em) { .two-col { grid-template-columns: 1fr 1fr; } }
-.panel { background: var(--color-bg); border-radius: var(--radius); padding: 16px 20px; border-top: 4px solid var(--color-heading); }
+.panel { background: var(--color-panel); border-radius: var(--radius); padding: 16px 20px; border-top: 4px solid var(--color-heading); }
 .panel-cannot { border-top-color: var(--color-text-muted); }
 .panel ul { padding-left: 1.2em; margin-bottom: 0; }
 .panel li + li { margin-top: 0.4em; }
@@ -76,6 +84,7 @@
 .cta-band h2 { color: var(--color-band-text); margin: 0 0 0.75rem; }
 .cta-band p { margin: 0; }
 .cta-band :focus-visible { outline-color: var(--color-band-focus); }
+.cta-band a:not(.btn) { color: var(--color-band-text); }
 
 /* Form */
 .signup-form { display: grid; gap: 1.25rem; max-width: 36rem; margin-top: 1rem; }
