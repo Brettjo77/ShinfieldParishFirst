@@ -7,7 +7,7 @@
   "electionDateText": "Thursday 6 May 2027",
   "seats": 18,
   "majority": 10,
-  "wardCount": "[[5, confirm for 2027]]",
+  "wardCount": 5,
   "wards": [
     "Shinfield Village",
     "Shinfield North",
@@ -15,7 +15,7 @@
     "Spencers Wood South",
     "Grazeley"
   ],
-  "wardsConfirmed": false,
+  "wardsConfirmed": true,
   "ecRegistered": false,
   "imprint": {
     "promoter": "[[promoter name]]",
