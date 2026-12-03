@@ -16,7 +16,7 @@ export function render({ site, build }) {
     "PRODID:-//Shinfield Parish Independents//Website//EN",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
-    `UID:launch-meeting-${d}@shinfieldparishfirst.org.uk`,
+    `UID:launch-meeting-${d}@shinfieldparishindependents.co.uk`,
     `DTSTAMP:${build.today.replace(/-/g, "")}T000000Z`,
     `DTSTART;TZID=Europe/London:${d}T${t(m.startTime)}`,
     `DTEND;TZID=Europe/London:${d}T${t(m.endTime)}`,

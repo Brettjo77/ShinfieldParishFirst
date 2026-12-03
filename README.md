@@ -10,7 +10,7 @@ The full specification is in [`docs/brief/SPF-WEBSITE-SPEC.md`](docs/brief/SPF-W
 
 - **Change wording or settings:** see [`docs/EDITING.md`](docs/EDITING.md).
 - **Change the logo or colours after the group decides:** see [`docs/REBRAND.md`](docs/REBRAND.md).
-- **Put the site on shinfieldparishfirst.org.uk:** see [`docs/GOING-LIVE.md`](docs/GOING-LIVE.md).
+- **Put the site on shinfieldparishindependents.co.uk:** see [`docs/GOING-LIVE.md`](docs/GOING-LIVE.md).
 
 ## How it works
 

@@ -46,7 +46,7 @@ test("every page has a unique title, a 120-160 character description and a canon
     const desc = html.match(/<meta name="description" content="([^"]+)">/)?.[1] ?? "";
     const len = desc.replace(/&#39;|&quot;|&amp;/g, "x").length;
     assert.ok(len >= 120 && len <= 160, `${urlOf(f)} description is ${len} characters`);
-    assert.match(html, /<link rel="canonical" href="https:\/\/shinfieldparishfirst\.org\.uk\//, `${urlOf(f)} canonical`);
+    assert.match(html, /<link rel="canonical" href="https:\/\/shinfieldparishindependents\.co\.uk\//, `${urlOf(f)} canonical`);
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${urlOf(f)} must have exactly one h1`);
   }
 });

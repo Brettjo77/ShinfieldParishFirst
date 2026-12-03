@@ -1,7 +1,7 @@
 {
   "name": "Shinfield Parish Independents",
   "tagline": "Parish before party",
-  "url": "https://shinfieldparishfirst.org.uk",
+  "url": "https://shinfieldparishindependents.co.uk",
   "lang": "en-GB",
   "electionDate": "2027-05-06",
   "electionDateText": "Thursday 6 May 2027",
@@ -23,7 +23,7 @@
     "sameAddress": true,
     "spfAddress": "[[SPI correspondence address]]"
   },
-  "email": "contact@shinfieldparishfirst.co.uk",
+  "email": "contact@shinfieldparishindependents.co.uk",
   "facebook": "[[Facebook page URL]]",
   "postalAddress": "[[correspondence address]]",
   "surveyUrl": "[[survey link]]",
