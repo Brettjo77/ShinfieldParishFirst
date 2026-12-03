@@ -9,7 +9,7 @@ Every fact that might change is here. Text in `[[double brackets]]` is a placeho
 | Setting | What it is |
 |---|---|
 | `imprint.promoter`, `imprint.address` | The election imprint shown at the foot of every page and on the share image. Required by law. If the promoter's address differs from SPF's, set `sameAddress` to `false` and fill in `spfAddress`. |
-| `email` | Contact email (currently contact@shinfieldparishfirst.co.uk). |
+| `email` | Contact email (currently contact@shinfieldparishindependents.co.uk). |
 | `postalAddress` | Correspondence address shown on Contact and Privacy. |
 | `facebook` | Facebook page address. Hidden until set. |
 | `surveyUrl`, `surveyProvider` | Survey link and the service's name (for example Tally). The button shows "The survey opens soon" until set. |
