@@ -16,8 +16,8 @@ const fontUrl = (f) => "data:font/woff2;base64," + fs.readFileSync(path.join(roo
 const svgUrl = (f) => "data:image/svg+xml;base64," + fs.readFileSync(path.join(root, "src/assets/img/brand", f)).toString("base64");
 
 const imprint = site.imprint.sameAddress
-  ? `Promoted by ${site.imprint.promoter} on behalf of Shinfield Parish First, both of ${site.imprint.address}.`
-  : `Promoted by ${site.imprint.promoter}, ${site.imprint.address}, on behalf of Shinfield Parish First, ${site.imprint.spfAddress}.`;
+  ? `Promoted by ${site.imprint.promoter} on behalf of Shinfield Parish Independents, both of ${site.imprint.address}.`
+  : `Promoted by ${site.imprint.promoter}, ${site.imprint.address}, on behalf of Shinfield Parish Independents, ${site.imprint.spfAddress}.`;
 if (process.env.ELEVENTY_ENV === "production" && isPh(imprint)) {
   console.error("Share card: the imprint still has a placeholder.");
   process.exit(1);

@@ -1,5 +1,5 @@
 {
-  "name": "Shinfield Parish First",
+  "name": "Shinfield Parish Independents",
   "tagline": "Parish before party",
   "url": "https://shinfieldparishindependents.co.uk",
   "lang": "en-GB",
@@ -21,7 +21,7 @@
     "promoter": "[[promoter name]]",
     "address": "[[promoter address]]",
     "sameAddress": true,
-    "spfAddress": "[[SPF correspondence address]]"
+    "spfAddress": "[[SPI correspondence address]]"
   },
   "email": "contact@shinfieldparishindependents.co.uk",
   "facebook": "[[Facebook page URL]]",
@@ -36,7 +36,7 @@
     "dataLocation": "[[where the form service stores data, and the transfer safeguard if outside the UK]]"
   },
   "privacy": {
-    "controller": "[[data controller: Shinfield Parish First, or the named officer until SPF is constituted]]",
+    "controller": "[[data controller: Shinfield Parish Independents, or the named officer until SPI is constituted]]",
     "retainUntil": "[[31 August 2027]]"
   },
   "links": {

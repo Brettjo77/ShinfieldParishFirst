@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-title: "Shinfield Parish First: local people standing for the parish"
+title: "Shinfield Parish Independents: local people standing for the parish"
 description: "Independent residents standing together for Shinfield Parish Council on 6 May 2027. No national party, no whip. Find out how you could stand or help."
 permalink: /
 cta: stand
@@ -10,7 +10,7 @@ jsonld: true
 <div class="wrap">
 <p class="eyebrow">Shinfield Parish Council election · {{ site.electionDateText }}</p>
 <h1>Local people, standing for the parish. No national party. No whip.</h1>
-<p class="lead">Shinfield Parish First is a group of independent residents who want to serve on Shinfield Parish Council. Each of us keeps our own voice. We share one name on the ballot so you can tell who we are.</p>
+<p class="lead">Shinfield Parish Independents is a group of independent residents who want to serve on Shinfield Parish Council. Each of us keeps our own voice. We share one name on the ballot so you can tell who we are.</p>
 <p class="btns"><a class="btn" href="/stand-with-us/">Could you stand?</a> <a class="btn btn-secondary" href="/stand-with-us/#advocate">Back us without standing</a></p>
 <p><a href="/what-a-councillor-does/">What does a parish councillor do?</a></p>
 <ul class="facts">
@@ -29,7 +29,7 @@ jsonld: true
 <ul class="cards cards-3">
 <li class="card"><h3>Parish first.</h3><p>We stand on the things the parish council can actually decide, and nothing else.</p></li>
 <li class="card"><h3>Working with everyone.</h3><p>We're not here to oppose any party. We'll work with every councillor, whoever is elected, to get things done for the parish.</p></li>
-<li class="card"><h3>No whip.</h3><p>Every Shinfield Parish First councillor votes the way they think is right for the parish. Nobody tells them how.</p></li>
+<li class="card"><h3>No whip.</h3><p>Every councillor elected for Shinfield Parish Independents votes the way they think is right for the parish. Nobody tells them how.</p></li>
 </ul>
 <p><a href="/about/#questions">Aren't you just another party? Read our answers</a></p>
 </div>

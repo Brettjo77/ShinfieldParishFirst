@@ -2,7 +2,7 @@
   "name": "shinfield-parish-first-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Website for Shinfield Parish First, independent residents standing for Shinfield Parish Council in May 2027.",
+  "description": "Website for Shinfield Parish Independents, independent residents standing for Shinfield Parish Council in May 2027.",
   "type": "module",
   "engines": {
     "node": ">=22 <23"

@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: "Privacy notice · Shinfield Parish First"
-description: "How Shinfield Parish First collects, uses and protects your details when you sign up, take our survey or email us, and your rights under UK data protection law."
+title: "Privacy notice · Shinfield Parish Independents"
+description: "How Shinfield Parish Independents collects, uses and protects your details when you sign up, take our survey or email us, and your rights under UK data law."
 permalink: /privacy/
 lastUpdated: "2026-11-27"
 reviewStatus: "[[Draft privacy notice: Brett to review before going live]]"
@@ -14,7 +14,7 @@ reviewStatus: "[[Draft privacy notice: Brett to review before going live]]"
 
 ## Who we are
 
-Shinfield Parish First is a group of independent residents standing in the Shinfield Parish Council election. You can contact us by email at {{ site.email | ph | safe }} or by post at {{ site.postalAddress | ph | safe }}.
+Shinfield Parish Independents is a group of independent residents standing in the Shinfield Parish Council election. You can contact us by email at {{ site.email | ph | safe }} or by post at {{ site.postalAddress | ph | safe }}.
 
 The data controller is {{ site.privacy.controller | ph | safe }}.
 

@@ -1,24 +1,52 @@
 ---
 layout: layouts/base.njk
-title: "About us · Shinfield Parish First"
-description: "Why Shinfield Parish First exists, what a parish council can achieve when its members work together rather than along party lines, and who is behind it."
+title: "About us · Shinfield Parish Independents"
+description: "Why Shinfield Parish Independents exists, what a parish council can achieve when its members work together rather than along party lines, and who is behind it."
 permalink: /about/
 cta: advocate
 ---
 <section class="section">
 <div class="wrap prose">
 <p class="eyebrow">About us</p>
-<h1>Why Shinfield Parish First?</h1>
+<h1>Why Shinfield Parish Independents?</h1>
 
 Parish councils should be run by people who answer to the parish. We want a full team of capable local candidates on the ballot in May 2027, so residents have a real choice.
 
-Shinfield Parish First is open to anyone who lives or works in the parish and shares our aims. We are not part of any national party and we do not tell our councillors how to vote. What links us is a commitment to put the parish first, to work together across the wards, and to give residents straight answers.
+Shinfield Parish Independents is open to anyone who lives or works in the parish and shares our aims. We are not part of any national party and we do not tell our councillors how to vote. What links us is a commitment to put the parish first, to work together across the wards, and to give residents straight answers.
 
 {% if site.ecRegistered %}We are registered with the Electoral Commission as a local party, only for Shinfield Parish Council elections.{% else %}We are registering as a local party with the Electoral Commission, only for Shinfield Parish Council elections.{% endif %} That is simply what lets independents share a name and emblem on the ballot paper.
 
 ## Teamwork, not party lines
 
 It doesn't matter how you vote in borough or general elections. Parish work doesn't split along party lines: it's about getting things done for the people who live here. That needs a team with a real mix of ages, backgrounds and skills, where everyone brings something new and each person makes their own call on what's right for the parish.
+
+</div>
+</section>
+
+<section class="section section-alt" aria-labelledby="statement">
+<div class="wrap prose">
+<h2 id="statement">Our founding statement</h2>
+
+**Local people, local decisions, no party whip.**
+
+Shinfield Parish Council looks after the things residents use every day: sports pitches and pavilions, play areas, open spaces, allotments, community buildings, and the parish's voice on planning. It spends about {{ site.figures.precept }} a year, paid by every household through council tax.
+
+None of that is left or right. A floodlit padel court, a safe cycling trail for children or a long lease that secures a sports site does not belong to any national party. We believe parish decisions should be made by residents answering to residents, not to a party line set somewhere else. We are not against any party. We are for Shinfield parish.
+
+We stand for the parish council only. We will not stand for the borough council or Parliament.
+
+We deliberately don't publish a long list of policy positions, because a free vote means each councillor makes up their own mind. Our manifesto will set out a few shared priorities, taken from what residents tell us in our survey.
+
+## How we are run
+
+Our draft rules will be agreed at our founding meeting. They say:
+
+- **Membership is free** and open to anyone who lives, works or studies in the parish and supports the founding statement. Members can't belong to another registered party.
+- **A committee of 4 to 10 members** runs the group, including a Chair, Secretary and Treasurer, all elected each year at an annual general meeting that every member can attend.
+- **No whip.** Nobody in the group, no rule and no meeting can tell a councillor how to vote. Councillors follow the parish council's Code of Conduct, which always comes first.
+- **Candidates are chosen fairly.** Members apply, a panel of at least three committee members talks with them, and the committee approves candidates by majority.
+- **Open money.** Our money is held in a bank account in the group's name, and every payment needs two unrelated signatories. We will publish where larger donations come from, and we won't take money from any national party.
+- **Unpaid.** Nobody is paid. Reasonable expenses are repaid against receipts.
 
 </div>
 </section>
@@ -33,7 +61,7 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 </details>
 <details>
 <summary>Will someone tell your councillors how to vote?</summary>
-<p>No. Every Shinfield Parish First councillor votes the way they think is right for the parish. We share a name and three simple principles, not a party line.</p>
+<p>No. Every councillor elected for Shinfield Parish Independents votes the way they think is right for the parish. We share a name and three simple principles, not a party line.</p>
 </details>
 <details>
 <summary>Are you against the political parties?</summary>
@@ -53,7 +81,7 @@ It doesn't matter how you vote in borough or general elections. Parish work does
 </details>
 <details>
 <summary>How do I vote for you?</summary>
-<p>On {{ site.electionDateText }}, look for Shinfield Parish First next to candidates' names on your ballot paper{% if not site.ecRegistered %}, once our registration is confirmed{% endif %}.</p>
+<p>On {{ site.electionDateText }}, look for Shinfield Parish Independents next to candidates' names on your ballot paper{% if not site.ecRegistered %}, once our registration is confirmed{% endif %}.</p>
 </details>
 </div>
 </div>
@@ -75,7 +103,7 @@ Most of Shinfield Parish Council's current councillors were elected without a pa
 </li>
 {%- endfor %}
 </ol>
-<p class="small-note">These were decisions of Shinfield Parish Council and its committees. Current councillors are not part of Shinfield Parish First unless they say so, and nothing here means they support us. This site is not run by or connected with the parish council.</p>
+<p class="small-note">These were decisions of Shinfield Parish Council and its committees. Current councillors are not part of Shinfield Parish Independents unless they say so, and nothing here means they support us. This site is not run by or connected with the parish council.</p>
 </div>
 </section>
 
@@ -83,7 +111,7 @@ Most of Shinfield Parish Council's current councillors were elected without a pa
 <div class="wrap prose">
 <h2>Who started it</h2>
 
-Shinfield Parish First was started by {{ site.founder.name }}, a long-time resident who joined the parish council in 2025 with no background in local government and now chairs its Facilities Committee.
+Shinfield Parish Independents was started by {{ site.founder.name }}, a long-time resident who joined the parish council in 2025 with no background in local government and now chairs its Facilities Committee.
 
 <figure class="pull-quote">
 <blockquote><p>“It's been rewarding, demanding and worthwhile.”</p></blockquote>

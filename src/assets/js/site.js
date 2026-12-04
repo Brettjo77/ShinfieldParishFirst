@@ -1,4 +1,4 @@
-/* Shinfield Parish First: menu button and sign-up form checks. The site works fully without this file. */
+/* Shinfield Parish Independents: menu button and sign-up form checks. The site works fully without this file. */
 (function () {
   "use strict";
 

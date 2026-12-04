@@ -1,4 +1,4 @@
-# Shinfield Parish First website: build specification
+# Shinfield Parish Independents website: build specification
 
 **For:** Claude Code (or any developer), building in `https://github.com/Brettjo77/ShinfieldParishFirst`
 **Owner:** Brett (GitHub `Brettjo77`)
@@ -22,11 +22,11 @@
 
 ## 1. What the site is for
 
-Shinfield Parish First (SPF) is a group of independent residents standing under one shared name in the **Shinfield Parish Council election on Thursday 6 May 2027**. The council has **18 seats** from May 2027, so **10 is a majority**. SPF is registering with the Electoral Commission as a minor party for parish elections only, so that independents can share a name and emblem on the ballot. Each councillor keeps their own voice; there is no whip.
+Shinfield Parish Independents (SPI) is a group of independent residents standing under one shared name in the **Shinfield Parish Council election on Thursday 6 May 2027**. The council has **18 seats** from May 2027, so **10 is a majority**. SPI is registering with the Electoral Commission as a minor party for parish elections only, so that independents can share a name and emblem on the ballot. Each councillor keeps their own voice; there is no whip.
 
 The site has **two main purposes** (Brett, 27 November 2026). Every page must serve at least one of them, and the home page must serve both above the fold on a phone:
 
-1. **Inform: what SPF is and why it exists.** A visitor should leave knowing that SPF is local, independent residents sharing one name on the ballot; that it belongs to no national party and has no whip; why that matters for a parish council (the council should answer to the parish, not to a party line); and what a parish councillor actually does and can and cannot do.
+1. **Inform: what SPI is and why it exists.** A visitor should leave knowing that SPI is local, independent residents sharing one name on the ballot; that it belongs to no national party and has no whip; why that matters for a parish council (the council should answer to the parish, not to a party line); and what a parish councillor actually does and can and cannot do.
 2. **Recruit non-political advocates.** People who care about the parish and are not standing for a party, in two groups:
    - **Candidates** for all 18 seats, across every ward.
    - **Advocates**: supporters who back the idea without standing. They talk to neighbours, share posts, deliver leaflets, display a window poster, come to meetings, and help find candidates. "Non-political" means non-party: nobody is asked about their party politics, and no party membership is needed.
@@ -60,9 +60,9 @@ These come from election law, data protection law and the group's own decisions.
 ### 3.1 Election imprint on every page
 UK law (Elections Act 2022, digital imprints) requires election material published online to show who promoted it. The footer of **every page** must carry:
 
-> Promoted by `[[promoter name]]` on behalf of Shinfield Parish First, both of `[[promoter address]]`.
+> Promoted by `[[promoter name]]` on behalf of Shinfield Parish Independents, both of `[[promoter address]]`.
 
-- Drive it from `site.imprint.promoter` and `site.imprint.address` in one data file. If the promoter's address is the same as SPF's, use the "both of" form above; if different, use: "Promoted by `[[name]]`, `[[address]]`, on behalf of Shinfield Parish First, `[[SPF address]]`." Support both via config (`site.imprint.sameAddress: true|false`).
+- Drive it from `site.imprint.promoter` and `site.imprint.address` in one data file. If the promoter's address is the same as SPI's, use the "both of" form above; if different, use: "Promoted by `[[name]]`, `[[address]]`, on behalf of Shinfield Parish Independents, `[[SPI address]]`." Support both via config (`site.imprint.sameAddress: true|false`).
 - The imprint must be real text (not an image), visible without clicking, and included in the printed version of the page.
 - Social share images (section 9.3) are also digital material. Either include a short imprint line on the image or make sure every post carries it. The default share image built here **must** include the imprint in small type.
 - **Build must fail** if the imprint still contains a placeholder when building for production (section 11.3).
@@ -71,7 +71,7 @@ UK law (Elections Act 2022, digital imprints) requires election material publish
 ### 3.2 Not the parish council
 Every page footer must say:
 
-> Shinfield Parish First is an independent group. It is not connected with Shinfield Parish Council or Wokingham Borough Council.
+> Shinfield Parish Independents is a local residents' group. It is not connected with Shinfield Parish Council or Wokingham Borough Council.
 
 And:
 - No Shinfield Parish Council crest, logo, photos or documents.
@@ -89,7 +89,7 @@ WCAG 2.2 level AA throughout (section 8). This is a requirement, not a nice to h
 
 ### 3.5 Honesty
 - No figures without a source. The precept and Band D figures carry a "last checked" date in config and are shown with it.
-- Nothing claims SPF is registered with the Electoral Commission until `site.ecRegistered` is `true`.
+- Nothing claims SPI is registered with the Electoral Commission until `site.ecRegistered` is `true`.
 
 ---
 
@@ -114,7 +114,7 @@ The interim logo kit is in `docs/brief/brand/` (see its `README.md`):
 
 Rules:
 - Copy the kit into `src/assets/img/brand/` unchanged. A rebrand replaces these files with new ones of the same names.
-- The lockup SVGs use live text in Bricolage Grotesque. On the website, build the header lockup in HTML instead: the emblem SVG inline (`aria-hidden="true"`) plus the name and tagline as real text in the self-hosted heading font. The link text "Shinfield Parish First, home" is the accessible name. Use the lockup PNGs only where the font cannot load, such as the share card generator.
+- The lockup SVGs use live text in Bricolage Grotesque. On the website, build the header lockup in HTML instead: the emblem SVG inline (`aria-hidden="true"`) plus the name and tagline as real text in the self-hosted heading font. The link text "Shinfield Parish Independents, home" is the accessible name. Use the lockup PNGs only where the font cannot load, such as the share card generator.
 - Minimum emblem size on screen: 40px. Clear space: a quarter of the emblem's width on all sides.
 - The kit README mentions Google Fonts; **the website must not use them** (section 3.3). Self-host the fonts instead.
 - Other concepts (Oak and landmarks, Shinfield landmarks) are on the brand page for the group to weigh. Do not build them.
@@ -183,7 +183,7 @@ All variable facts live in `src/_data/site.json`. Templates never hard-code them
 
 ```json
 {
-  "name": "Shinfield Parish First",
+  "name": "Shinfield Parish Independents",
   "tagline": "Parish before party",
   "url": "https://shinfieldparishfirst.org.uk",
   "lang": "en-GB",
@@ -199,7 +199,7 @@ All variable facts live in `src/_data/site.json`. Templates never hard-code them
     "promoter": "[[promoter name]]",
     "address": "[[promoter address]]",
     "sameAddress": true,
-    "spfAddress": "[[SPF correspondence address]]"
+    "spfAddress": "[[SPI correspondence address]]"
   },
   "email": "[[contact email]]",
   "facebook": "[[Facebook page URL]]",
@@ -235,7 +235,7 @@ Placeholder rules:
 - In a production build (`ELEVENTY_ENV=production`), the build **fails** and lists every placeholder still present. Exception list: none for the imprint, email and form action. `wardCount`, `surveyUrl` and `facebook` may be hidden instead (the component that uses them is not rendered when the value is a placeholder), so the site can launch before they exist.
 - Where a value is unconfirmed (`confirmed: false`), show the plain word "(to be confirmed)" after it in all builds.
 
-Open items for Brett, at 27 November 2026: promoter name and address, SPF correspondence address, contact email (domain mailbox or forwarding), Facebook URL, survey link, form service, launch meeting date and venue booking, ward names and seats per ward for 2027, figures re-check, nomination deadline from Wokingham Borough Council.
+Open items for Brett, at 27 November 2026: promoter name and address, SPI correspondence address, contact email (domain mailbox or forwarding), Facebook URL, survey link, form service, launch meeting date and venue booking, ward names and seats per ward for 2027, figures re-check, nomination deadline from Wokingham Borough Council.
 
 ---
 
@@ -245,16 +245,16 @@ One URL per page, trailing slash, lower case. Every page has the shared header, 
 
 | # | Page | URL | `<title>` |
 |---|---|---|---|
-| 1 | Home | `/` | Shinfield Parish First: local people standing for the parish |
-| 2 | About us | `/about/` | About us · Shinfield Parish First |
-| 3 | What a councillor does | `/what-a-councillor-does/` | What a parish councillor does · Shinfield Parish First |
-| 4 | Stand with us | `/stand-with-us/` | Stand with us · Shinfield Parish First |
-| 5 | Have your say | `/have-your-say/` | Have your say · Shinfield Parish First |
-| 6 | Contact | `/contact/` | Contact · Shinfield Parish First |
-| 7 | Privacy notice | `/privacy/` | Privacy notice · Shinfield Parish First |
-| 8 | Accessibility statement | `/accessibility/` | Accessibility statement · Shinfield Parish First |
-| 9 | Thank you (form success) | `/thank-you/` | Thank you · Shinfield Parish First (`noindex`) |
-| 10 | Not found | `/404.html` | Page not found · Shinfield Parish First (`noindex`) |
+| 1 | Home | `/` | Shinfield Parish Independents: local people standing for the parish |
+| 2 | About us | `/about/` | About us · Shinfield Parish Independents |
+| 3 | What a councillor does | `/what-a-councillor-does/` | What a parish councillor does · Shinfield Parish Independents |
+| 4 | Stand with us | `/stand-with-us/` | Stand with us · Shinfield Parish Independents |
+| 5 | Have your say | `/have-your-say/` | Have your say · Shinfield Parish Independents |
+| 6 | Contact | `/contact/` | Contact · Shinfield Parish Independents |
+| 7 | Privacy notice | `/privacy/` | Privacy notice · Shinfield Parish Independents |
+| 8 | Accessibility statement | `/accessibility/` | Accessibility statement · Shinfield Parish Independents |
+| 9 | Thank you (form success) | `/thank-you/` | Thank you · Shinfield Parish Independents (`noindex`) |
+| 10 | Not found | `/404.html` | Page not found · Shinfield Parish Independents (`noindex`) |
 
 Main navigation (in this order): Home, About us, What a councillor does, Stand with us, Have your say, Contact. Footer links: Privacy notice, Accessibility statement, Contact.
 
@@ -266,7 +266,7 @@ The copy below is the approved draft. Keep headings and wording. `{{site.x}}` me
 
 **H1:** Local people, standing for the parish. No national party. No whip.
 
-**Intro:** Shinfield Parish First is a group of independent residents who want to serve on Shinfield Parish Council. Each of us keeps our own voice. We share one name on the ballot so you can tell who we are.
+**Intro:** Shinfield Parish Independents is a group of independent residents who want to serve on Shinfield Parish Council. Each of us keeps our own voice. We share one name on the ballot so you can tell who we are.
 
 **Buttons:** "Could you stand?" → `/stand-with-us/` (primary). "Back us without standing" → `/stand-with-us/#advocate` (secondary). Text link below: "What does a parish councillor do?" → `/what-a-councillor-does/`.
 
@@ -284,7 +284,7 @@ Link: "Read more about us" → `/about/`
 
 **Section H2: How we will look on the ballot**
 An illustration of two ballot rows (a plain HTML/CSS figure, not an image):
-- Row 1: "SURNAME, Firstname" / "Shinfield Parish First" / the mono mark in a box / an empty voting box
+- Row 1: "SURNAME, Firstname" / "Shinfield Parish Independents" / the mono mark in a box / an empty voting box
 - Row 2: "SURNAME, Firstname" / "Other description" / empty emblem box / empty voting box
 
 Caption: Illustration only. Our name and emblem appear on the ballot once registered with the Electoral Commission. (When `ecRegistered` is true: "Illustration only. Real ballot papers are set out by the returning officer.")
@@ -309,11 +309,11 @@ Link: "Add to your calendar" → a static `.ics` file generated at build time (o
 ### 6.2 About us `/about/`
 
 **Eyebrow:** About us
-**H1:** Why Shinfield Parish First?
+**H1:** Why Shinfield Parish Independents?
 
 Parish councils should be run by people who answer to the parish. We want a full team of capable local candidates on the ballot in May 2027, so residents have a real choice.
 
-Shinfield Parish First is open to anyone who lives or works in the parish and shares our aims. We are not part of any national party and we do not tell our councillors how to vote. What links us is a commitment to put the parish first, to work together across the wards, and to give residents straight answers.
+Shinfield Parish Independents is open to anyone who lives or works in the parish and shares our aims. We are not part of any national party and we do not tell our councillors how to vote. What links us is a commitment to put the parish first, to work together across the wards, and to give residents straight answers.
 
 We are registering as a local party with the Electoral Commission, only for Shinfield Parish Council elections. That is simply what lets independents share a name and emblem on the ballot paper.
 (When `ecRegistered` is true, replace the first sentence with: "We are registered with the Electoral Commission as a local party, only for Shinfield Parish Council elections.")
@@ -400,7 +400,7 @@ The council grows to {{site.seats}} seats in May 2027, so {{site.majority}} coun
 **Eyebrow:** Stand with us
 **H1:** Stand with us
 
-Intro *(new copy, draft for Brett's approval)*: There are two ways to stand with Shinfield Parish First: put yourself forward for a seat, or back us as an advocate. Either way, we won't ask about your party politics. All we ask is that you put the parish first.
+Intro *(new copy, draft for Brett's approval)*: There are two ways to stand with Shinfield Parish Independents: put yourself forward for a seat, or back us as an advocate. Either way, we won't ask about your party politics. All we ask is that you put the parish first.
 
 On-page links: "Stand for a seat" (`#stand`) · "Be an advocate" (`#advocate`) · "Put your name forward" (`#signup`).
 
@@ -472,7 +472,7 @@ Looking for Shinfield Parish Council itself? It has its own website and office a
 ### 6.7 Privacy notice `/privacy/`
 
 Plain-English notice. Claude Code drafts it from this outline, with placeholders, and marks it for Brett's review. It must cover:
-1. **Who we are.** Shinfield Parish First, contact {{site.email}}, {{site.postalAddress}}. Data controller: SPF (or the named officer until SPF is constituted; placeholder).
+1. **Who we are.** Shinfield Parish Independents, contact {{site.email}}, {{site.postalAddress}}. Data controller: SPI (or the named officer until SPI is constituted; placeholder).
 2. **What we collect** through the sign-up form: name, email, ward (optional), how you'd like to help (for example standing, or helping as an advocate), anything else you choose to tell us, your consent. Through the survey: your answers, and contact details only if you choose to give them. Through email: whatever you send.
 3. **Why, and our lawful basis.** To contact you about the campaign and the ways you offered to help. Because supporting a political group can reveal your political opinions, we rely on your **explicit consent** (UK GDPR Article 6(1)(a) and Article 9(2)(a)). You can withdraw it at any time by emailing us; it does not affect anything done before.
 4. **Who processes it.** The form service [[provider]] stores submissions on our behalf under a data processing agreement; say where it stores data and, if outside the UK, the transfer safeguard. GitHub hosts the website and, like any web host, receives visitors' IP addresses in server logs; we cannot see them. [If analytics is enabled: GoatCounter, which counts visits without cookies or personal data.]
@@ -485,7 +485,7 @@ Plain-English notice. Claude Code drafts it from this outline, with placeholders
 Short statement: aims for WCAG 2.2 AA; how it was tested (automated plus manual keyboard and screen reader checks, with dates); known issues (none at launch, or list them); how to ask for information in another format ({{site.email}}); date of last review.
 
 ### 6.9 Thank you `/thank-you/`
-H1: Thank you. Text: We've got your details and someone from Shinfield Parish First will be in touch. You can ask us to delete them at any time by emailing {{site.email}}. Link back to Home.
+H1: Thank you. Text: We've got your details and someone from Shinfield Parish Independents will be in touch. You can ask us to delete them at any time by emailing {{site.email}}. Link back to Home.
 
 ### 6.10 404
 H1: We can't find that page. Text with links to Home and Contact. Same header and footer.
@@ -494,8 +494,8 @@ H1: We can't find that page. Text with links to Home and Contact. Same header an
 **Header:** skip link ("Skip to main content"), logo lockup linking home, "Get involved" button (6.12), main nav. On narrow screens the nav collapses behind a "Menu" button (a real `<button>` with `aria-expanded`, works without JavaScript by showing the nav as a list below the header). Current page marked with `aria-current="page"`.
 
 **Footer**, on every page, in this order:
-1. Shinfield Parish First · {{site.tagline}} · Independent residents standing for Shinfield Parish Council
-2. Shinfield Parish First is an independent group. It is not connected with Shinfield Parish Council or Wokingham Borough Council.
+1. Shinfield Parish Independents · {{site.tagline}} · Independent residents standing for Shinfield Parish Council
+2. Shinfield Parish Independents is a local residents' group. It is not connected with Shinfield Parish Council or Wokingham Borough Council.
 3. Links: Privacy notice · Accessibility statement · Contact
 4. The imprint (section 3.1), on its own line, at least 16px.
 
@@ -518,7 +518,7 @@ The header also carries a compact "Get involved" button linking to `/stand-with-
 | Where you live | select: the wards from `site.wards`, plus "Not sure" and "Outside the parish" | No | Add "(ward names for 2027 to be confirmed)" hint while `wardsConfirmed` is false |
 | I'd like to | checkboxes in a `<fieldset>` with `<legend>`: Think about standing as a candidate; Be an advocate and spread the word; Help a candidate in my area; Deliver leaflets on my street; Display a window poster at election time; Join the steering group; Suggest someone who would make a good councillor | At least one | Support a `?role=advocate` or `?role=candidate` query string (and the `#advocate` link's button) that pre-ticks the matching box with JavaScript; without JavaScript nothing is pre-ticked |
 | Anything else? | textarea, 500 characters max | No | |
-| Consent | single checkbox, **unticked** | Yes | Label: "I agree to Shinfield Parish First keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the privacy notice." ("privacy notice" links to `/privacy/`) |
+| Consent | single checkbox, **unticked** | Yes | Label: "I agree to Shinfield Parish Independents keeping these details and contacting me about the campaign. I can ask for them to be deleted at any time. Read the privacy notice." ("privacy notice" links to `/privacy/`) |
 | Honeypot | hidden text field named per the provider's convention | No | Visually hidden and `tabindex="-1"`, `aria-hidden`, labelled "Leave this empty" |
 
 No phone number, address, date of birth or political history fields.
@@ -637,7 +637,7 @@ Add:
 
 The `www` CNAME points to `brettjo77.github.io` with **no repository name** and not to `@`. GitHub then redirects `www` to the apex automatically.
 
-Email records (MX, SPF TXT) for the contact address are separate and must not be removed if Brett sets up email.
+Email records (MX, SPI TXT) for the contact address are separate and must not be removed if Brett sets up email.
 
 Check: `dig shinfieldparishfirst.org.uk +noall +answer -t A` shows the four IPs; `dig www.shinfieldparishfirst.org.uk +noall +answer` shows the CNAME. DNS can take up to 24 hours.
 
@@ -737,7 +737,7 @@ ShinfieldParishFirst/
 ├─ eleventy.config.js
 ├─ package.json / package-lock.json / .nvmrc
 ├─ .editorconfig / .gitignore
-├─ LICENSE                 # code: MIT; content: all rights reserved to SPF (state both)
+├─ LICENSE                 # code: MIT; content: all rights reserved to SPI (state both)
 └─ README.md               # what the site is, how to run it, how it deploys
 ```
 
@@ -762,7 +762,7 @@ On every pull request: `npm ci`, preview build, full test suite, Lighthouse CI, 
 Brett (or Claude Code, reporting results) ticks each before the site goes on the real domain.
 
 **The two purposes**
-- [ ] A first-time visitor on a phone can tell from the home page, without scrolling past the second screen, what SPF is, that it has no national party or whip, and why it exists.
+- [ ] A first-time visitor on a phone can tell from the home page, without scrolling past the second screen, what SPI is, that it has no national party or whip, and why it exists.
 - [ ] Both recruitment routes (stand, be an advocate) are reachable in one tap from the home page and from every content page's call-to-action band.
 - [ ] The sign-up form offers advocate options, and `?role=advocate` pre-ticks the advocate box.
 - [ ] No page asks about or assumes anyone's party politics.
@@ -774,7 +774,7 @@ Brett (or Claude Code, reporting results) ticks each before the site goes on the
 - [ ] Brett's track record matches the Facilities Committee record: each item shows its status and source, nothing "in principle" is shown as done, and nothing from internal papers appears (Brett holds the list; redacted from this public copy).
 - [ ] Brett's achievements are phrased as council work, with the note that they were council decisions.
 - [ ] Figures show a "last checked" date within the last three months.
-- [ ] Nothing says SPF is registered until it is.
+- [ ] Nothing says SPI is registered until it is.
 - [ ] No `[[placeholder]]` left on the production site.
 - [ ] Privacy notice reviewed by Brett and names the actual form service.
 
@@ -820,4 +820,4 @@ Candidate profile pages per ward (planned once candidates agree; build `people.j
 
 ## 15. Prompt to give Claude Code
 
-> Build the Shinfield Parish First website in this repository, following `docs/brief/SPF-WEBSITE-SPEC.md` exactly. Read the whole spec first. Use the wording in section 6 word for word and keep every placeholder in `src/_data/site.json`. Work on a branch called `site-v1`, make all tests in section 11.2 pass, and open a pull request for me to review. Do not create accounts, buy anything, change DNS or GitHub settings, or set the custom domain: write `docs/GOING-LIVE.md` for me instead. When you finish, list any placeholder still open and any part of the spec you could not meet.
+> Build the Shinfield Parish Independents website in this repository, following `docs/brief/SPF-WEBSITE-SPEC.md` exactly. Read the whole spec first. Use the wording in section 6 word for word and keep every placeholder in `src/_data/site.json`. Work on a branch called `site-v1`, make all tests in section 11.2 pass, and open a pull request for me to review. Do not create accounts, buy anything, change DNS or GitHub settings, or set the custom domain: write `docs/GOING-LIVE.md` for me instead. When you finish, list any placeholder still open and any part of the spec you could not meet.

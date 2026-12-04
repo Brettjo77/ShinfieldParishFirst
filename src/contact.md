@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: "Contact · Shinfield Parish First"
-description: "Get in touch with Shinfield Parish First about the May 2027 parish council election, the parish council or getting involved. Email, Facebook or post."
+title: "Contact · Shinfield Parish Independents"
+description: "Get in touch with Shinfield Parish Independents about the May 2027 parish council election, the parish council or getting involved. Email, Facebook or post."
 permalink: /contact/
 cta: advocate
 ---
@@ -15,7 +15,7 @@ Ask us anything about the election, the parish council or how to get involved. W
 <ul class="contact-list">
 <li><strong>Email:</strong> {% if site.email | isPh %}{{ site.email | ph | safe }}{% else %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}</li>
 {%- if not (site.facebook | isPh) %}
-<li><strong>Facebook:</strong> <a href="{{ site.facebook }}">Shinfield Parish First on Facebook</a></li>
+<li><strong>Facebook:</strong> <a href="{{ site.facebook }}">Shinfield Parish Independents on Facebook</a></li>
 {%- elif not build.isProduction %}
 <li><strong>Facebook:</strong> {{ site.facebook | ph | safe }} <span class="small-note">(hidden on the live site until set)</span></li>
 {%- endif %}

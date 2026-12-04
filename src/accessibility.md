@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: "Accessibility statement · Shinfield Parish First"
-description: "How we make the Shinfield Parish First website accessible, how it was tested against WCAG 2.2 AA, known issues, and how to ask for information another way."
+title: "Accessibility statement · Shinfield Parish Independents"
+description: "How we make the Shinfield Parish Independents website accessible, how it was tested against WCAG 2.2 AA, known issues, and how to ask for another format."
 permalink: /accessibility/
 lastReviewed: "2026-11-27"
 ---

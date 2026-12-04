@@ -125,7 +125,7 @@ test("sign-up form: consent unticked and required, required fields labelled, pri
   assert.match(form, /<fieldset[\s\S]*<legend>/);
   assert.match(form, /href="\/(?:[^"]*\/)?privacy\/"/);
   assert.match(form, /name="form_name" value="signup"/);
-  assert.match(form, /name="consent_text" value="I agree to Shinfield Parish First keeping these details/);
+  assert.match(form, /name="consent_text" value="I agree to Shinfield Parish Independents keeping these details/);
   assert.match(form, /class="hp" aria-hidden="true"[\s\S]*tabindex="-1"/);
   assert.match(form, /maxlength="500"/);
   assert.ok(!/type="tel"|name="phone"|name="address"|date of birth/i.test(form), "no extra personal fields");
@@ -141,7 +141,7 @@ test("internal material never appears on the site", () => {
   assert.deepEqual(hits, []);
 });
 
-test("nothing claims SPF is registered while ecRegistered is false", () => {
+test("nothing claims SPI is registered while ecRegistered is false", () => {
   const site = JSON.parse(fs.readFileSync("src/_data/site.json", "utf8"));
   if (site.ecRegistered) return;
   for (const f of pages) assert.ok(!/We are registered with the Electoral Commission/.test(read(f)), urlOf(f));
