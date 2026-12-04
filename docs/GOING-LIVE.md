@@ -18,12 +18,21 @@ A production build stops until these have real values. The build log lists anyth
 - [ ] Optional (hidden until set): `surveyUrl` and `surveyProvider`, `facebook`, `wardCount`.
 - [ ] Set up the mailbox contact@shinfieldparishindependents.co.uk (for example with GoDaddy or Microsoft 365 email on the new domain), and check it receives mail. The site already shows this address.
 
+## 0. Rename the repository (agreed 4 December 2026)
+
+Do this before turning on Pages, because the github.io test address uses the repository name.
+
+1. Open https://github.com/Brettjo77/ShinfieldParishFirst → **Settings** (top right of the repository) → **General**.
+2. Under **Repository name**, type `ShinfieldParishIndependents` → **Rename**.
+
+GitHub redirects the old address and old git links to the new name, so nothing breaks. Pull request #1 and its history move with it. If you pick a different name, use it wherever `ShinfieldParishIndependents` appears below.
+
 ## 1. Turn on GitHub Pages and test on the github.io address
 
 1. Repository → **Settings → Pages**. Under **Build and deployment**, Source: **GitHub Actions**.
-2. Repository → **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `PAGES_PATH_PREFIX`, value `/ShinfieldParishFirst/`.
+2. Repository → **Settings → Secrets and variables → Actions → Variables → New repository variable**: name `PAGES_PATH_PREFIX`, value `/ShinfieldParishIndependents/` (the repository name between slashes).
 3. Merge a pull request into `main` (or **Actions → Deploy to GitHub Pages → Run workflow**).
-4. When the run is green, check `https://brettjo77.github.io/ShinfieldParishFirst/`. (It carries `noindex` so search engines ignore it.)
+4. When the run is green, check `https://brettjo77.github.io/ShinfieldParishIndependents/`. (It carries `noindex` so search engines ignore it.)
 
 Optional: **Settings → Branches → Add branch ruleset** for `main`, requiring a pull request and the "Check pull request" check to pass.
 

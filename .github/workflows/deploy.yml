@@ -35,7 +35,7 @@ jobs:
           npm run build
           npm test
       # Then build for the real address. Until the custom domain is set, set the repository variable
-      # PAGES_PATH_PREFIX to /ShinfieldParishFirst/ (see docs/GOING-LIVE.md); afterwards set it to /.
+      # PAGES_PATH_PREFIX to /<repository name>/, e.g. /ShinfieldParishIndependents/ (see docs/GOING-LIVE.md); afterwards set it to /.
       - name: Build for Pages
         env:
           PATH_PREFIX: ${{ vars.PAGES_PATH_PREFIX || '/' }}

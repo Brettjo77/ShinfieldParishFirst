@@ -152,7 +152,7 @@ test("page weight: under 300 KB per page excluding fonts", () => {
   for (const f of pages) {
     const html = read(f);
     let size = fs.statSync(f).size + shared;
-    for (const m of html.matchAll(/<img[^>]*src="\/([^"]+)"/g)) size += fs.statSync(path.join(SITE, m[1].replace(/^ShinfieldParishFirst\//, ""))).size;
+    for (const m of html.matchAll(/<img[^>]*src="\/([^"]+)"/g)) size += fs.statSync(path.join(SITE, m[1].slice((process.env.PATH_PREFIX || "/").length - 1))).size;
     assert.ok(size < 300 * 1024, `${urlOf(f)} is ${Math.round(size / 1024)} KB`);
   }
   assert.ok(fs.statSync(path.join(SITE, "assets/js/site.js")).size < 10 * 1024, "JavaScript under 10 KB");
